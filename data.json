@@ -1,0 +1,67 @@
+[
+    {
+        "id": 1,
+        "name": "Interstellar",
+        "description": "Команда дослідників вирушає у космічну подорож, щоб знайти новий дім для людства.",
+        "year": 2014,
+        "genre": "Фантастика",
+        "rating": 8.7,
+        "actors": [
+            "Matthew McConaughey",
+            "Anne Hathaway",
+            "Jessica Chastain"
+        ],
+        "poster": ""
+    },
+    {
+        "id": 2,
+        "name": "Inception",
+        "description": "Команда фахівців проникає у сни людей, щоб викрасти важливу інформацію.",
+        "year": 2010,
+        "genre": "Фантастика",
+        "rating": 8.8,
+        "actors": [
+            "Leonardo DiCaprio",
+            "Joseph Gordon-Levitt",
+            "Tom Hardy"
+        ],
+        "poster": ""
+    },
+    {
+        "id": 3,
+        "name": "Titanic",
+        "description": "Історія двох молодих людей, які знайомляться під час подорожі на лайнері.",
+        "year": 1997,
+        "genre": "Драма",
+        "rating": 7.9,
+        "actors": [
+            "Leonardo DiCaprio",
+            "Kate Winslet"
+        ],
+        "poster": ""
+    },
+    {
+        "name": "Garry Potter",
+        "description": "Гаррі Поттер — історія хлопчика-чарівника, який навчається у школі магії Гоґвортс, знаходить друзів і разом із ними бореться проти темного чаклуна Волдеморта.",
+        "genre": "Фантастика",
+        "year": 2001,
+        "rating": 7.7,
+        "actors": [
+            "1. Daniel Radcliffe — Гаррі Поттер.\n2. Rupert Grint — Рон Візлі.\n3. Emma Watson — Герміона Ґрейнджер.\n4. Richard Harris — Альбус Дамблдор.\n5. Alan Rickman — Северус Снейп.\n6. Robbie Coltrane — Рубеус Геґрід.\n7. Maggie Smith — Мінерва Макґонеґел.\n8. Tom Felton — Драко Мелфой."
+        ],
+        "poster": "https://garrypotter.org/1-film.html",
+        "id": 4
+    },
+    {
+        "name": "spiderman",
+        "description": "Пітер отримує суперсилу після укусу павука",
+        "genre": "фантастика",
+        "year": 2004,
+        "rating": 8.0,
+        "actors": [
+            "Ендрю гарфілд"
+        ],
+        "poster": "https://uakinogo.is/2187-chelovek-pauk.html",
+        "id": 5
+    }
+]
